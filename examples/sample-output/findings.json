@@ -1,0 +1,209 @@
+[
+  {
+    "name": "send weekly report",
+    "example": "Send weekly report to Acme (07/09)",
+    "count": 52,
+    "per_month": 17.4,
+    "minutes_each": 39.0,
+    "minutes_source": "logged",
+    "hours_per_month": 11.3,
+    "cost_per_month": 169.37,
+    "cadence": "weekly",
+    "median_gap_days": 7.0,
+    "people": [
+      "Tomas"
+    ],
+    "trigger": "Schedule",
+    "automation": "Build and send a recurring report",
+    "steps": [
+      "Pull the numbers",
+      "Format the summary",
+      "Send to the recipients"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "copy shopify orders into fulfilment sheet",
+    "example": "Copy new Shopify orders into fulfilment sheet Sep 01",
+    "count": 65,
+    "per_month": 21.7,
+    "minutes_each": 24.0,
+    "minutes_source": "logged",
+    "hours_per_month": 8.7,
+    "cost_per_month": 130.29,
+    "cadence": "daily",
+    "median_gap_days": 1.0,
+    "people": [
+      "Rina"
+    ],
+    "trigger": "Schedule",
+    "automation": "Move data from one tool to another",
+    "steps": [
+      "Read the source",
+      "Transform the rows",
+      "Write to the destination"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "onboard wholesale customer",
+    "example": "Onboard new wholesale customer Pim & Co",
+    "count": 12,
+    "per_month": 4.0,
+    "minutes_each": 45.0,
+    "minutes_source": "logged",
+    "hours_per_month": 3.0,
+    "cost_per_month": 45.1,
+    "cadence": "weekly",
+    "median_gap_days": 3.0,
+    "people": [
+      "Rina"
+    ],
+    "trigger": "Webhook",
+    "automation": "Onboard a new customer or hire",
+    "steps": [
+      "Receive the signup",
+      "Create accounts and folders",
+      "Send the welcome pack"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "reset password customer",
+    "example": "Reset password for customer #3028",
+    "count": 45,
+    "per_month": 15.0,
+    "minutes_each": 8.0,
+    "minutes_source": "logged",
+    "hours_per_month": 2.0,
+    "cost_per_month": 30.07,
+    "cadence": "daily",
+    "median_gap_days": 1.0,
+    "people": [
+      "Ken"
+    ],
+    "trigger": "Webhook",
+    "automation": "Handle a self-service request",
+    "steps": [
+      "Receive the request",
+      "Verify the requester",
+      "Do the reset and reply"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "follow suppliers who have not confirmed stock week",
+    "example": "Follow up with suppliers who have not confirmed stock, week 36",
+    "count": 13,
+    "per_month": 4.3,
+    "minutes_each": 28.0,
+    "minutes_source": "logged",
+    "hours_per_month": 2.0,
+    "cost_per_month": 30.4,
+    "cadence": "weekly",
+    "median_gap_days": 7.0,
+    "people": [
+      "Aisha"
+    ],
+    "trigger": "Schedule",
+    "automation": "Chase people who have not replied",
+    "steps": [
+      "Find open items past due",
+      "Send a follow-up",
+      "Escalate after two tries"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "reconcile stripe payouts bank statement",
+    "example": "Reconcile Stripe payouts with bank statement September",
+    "count": 3,
+    "per_month": 1.0,
+    "minutes_each": 106.0,
+    "minutes_source": "logged",
+    "hours_per_month": 1.8,
+    "cost_per_month": 26.56,
+    "cadence": "monthly",
+    "median_gap_days": 30.5,
+    "people": [
+      "Aisha"
+    ],
+    "trigger": "Schedule",
+    "automation": "Reconcile two records",
+    "steps": [
+      "Read both sources",
+      "Match rows",
+      "Flag mismatches"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "refund request order damaged item",
+    "example": "Refund request order #80239 - damaged item",
+    "count": 24,
+    "per_month": 8.0,
+    "minutes_each": 12.0,
+    "minutes_source": "logged",
+    "hours_per_month": 1.6,
+    "cost_per_month": 24.05,
+    "cadence": "weekly",
+    "median_gap_days": 2.0,
+    "people": [
+      "Ken"
+    ],
+    "trigger": "Webhook",
+    "automation": "Process a standard refund",
+    "steps": [
+      "Receive the request",
+      "Check the policy rules",
+      "Issue it or route to a human"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "check spend budget meta google",
+    "example": "Check ad spend vs budget in Meta and Google",
+    "count": 13,
+    "per_month": 4.3,
+    "minutes_each": 22.0,
+    "minutes_source": "logged",
+    "hours_per_month": 1.6,
+    "cost_per_month": 23.89,
+    "cadence": "weekly",
+    "median_gap_days": 7.0,
+    "people": [
+      "Tomas"
+    ],
+    "trigger": "Schedule",
+    "automation": "Run a routine check",
+    "steps": [
+      "Read the current state",
+      "Compare with the expected state",
+      "Alert if something is off"
+    ],
+    "automatable": true
+  },
+  {
+    "name": "create invoice",
+    "example": "Create invoice for Acme - September",
+    "count": 12,
+    "per_month": 4.0,
+    "minutes_each": 20.0,
+    "minutes_source": "logged",
+    "hours_per_month": 1.3,
+    "cost_per_month": 20.04,
+    "cadence": "monthly",
+    "median_gap_days": 30.5,
+    "people": [
+      "Aisha"
+    ],
+    "trigger": "Schedule",
+    "automation": "Create and send invoices",
+    "steps": [
+      "Read billable items",
+      "Create the invoice",
+      "Email it and log it"
+    ],
+    "automatable": true
+  }
+]

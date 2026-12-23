@@ -1,0 +1,105 @@
+{
+  "name": "Draft: Move data from one tool to another (copy shopify orders into fulfilment sheet)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days"
+            }
+          ]
+        }
+      },
+      "id": "b24a015f-9349-5759-9a5e-97c346f9c00d",
+      "name": "Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Read the source.\n// Replaces the manual task: \"Copy new Shopify orders into fulfilment sheet Sep 01\"\nreturn $input.all();"
+      },
+      "id": "d4562a58-e426-5e60-9a60-95fdf1b8fe66",
+      "name": "1. Read the source",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Transform the rows.\n// Replaces the manual task: \"Copy new Shopify orders into fulfilment sheet Sep 01\"\nreturn $input.all();"
+      },
+      "id": "edecedd3-2b61-5285-9c81-58eeca058383",
+      "name": "2. Transform the rows",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Write to the destination.\n// Replaces the manual task: \"Copy new Shopify orders into fulfilment sheet Sep 01\"\nreturn $input.all();"
+      },
+      "id": "89820c2d-62b8-52e5-a386-fa1de95d9b6c",
+      "name": "3. Write to the destination",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule": {
+      "main": [
+        [
+          {
+            "node": "1. Read the source",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Read the source": {
+      "main": [
+        [
+          {
+            "node": "2. Transform the rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Transform the rows": {
+      "main": [
+        [
+          {
+            "node": "3. Write to the destination",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "note": "Saves about 8.7 h/month. Drafted by ops-leak-finder; fill in credentials and logic before activating."
+  }
+}

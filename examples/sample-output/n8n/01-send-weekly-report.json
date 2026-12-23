@@ -1,0 +1,105 @@
+{
+  "name": "Draft: Build and send a recurring report (send weekly report)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks"
+            }
+          ]
+        }
+      },
+      "id": "b24a015f-9349-5759-9a5e-97c346f9c00d",
+      "name": "Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Pull the numbers.\n// Replaces the manual task: \"Send weekly report to Acme (07/09)\"\nreturn $input.all();"
+      },
+      "id": "d79aab38-d683-5025-9c06-1a456a7902e4",
+      "name": "1. Pull the numbers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Format the summary.\n// Replaces the manual task: \"Send weekly report to Acme (07/09)\"\nreturn $input.all();"
+      },
+      "id": "c2f2644e-9ba2-51fd-94bc-afaab96b6fc1",
+      "name": "2. Format the summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Send to the recipients.\n// Replaces the manual task: \"Send weekly report to Acme (07/09)\"\nreturn $input.all();"
+      },
+      "id": "da5d6b74-d86b-5887-9979-d7d63bb641b9",
+      "name": "3. Send to the recipients",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule": {
+      "main": [
+        [
+          {
+            "node": "1. Pull the numbers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Pull the numbers": {
+      "main": [
+        [
+          {
+            "node": "2. Format the summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Format the summary": {
+      "main": [
+        [
+          {
+            "node": "3. Send to the recipients",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "note": "Saves about 11.3 h/month. Drafted by ops-leak-finder; fill in credentials and logic before activating."
+  }
+}

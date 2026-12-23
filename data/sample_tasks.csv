@@ -1,0 +1,244 @@
+id,title,created,time_spent_min,assignee
+OPS-1001,Copy new Shopify orders into fulfilment sheet Sep 01,2026-09-01,24,Rina
+OPS-1002,Refund request order #80239 - damaged item,2026-09-01,13,Ken
+OPS-1003,Create invoice for Acme - September,2026-09-01,24,Aisha
+OPS-1004,Create invoice for Brightline - September,2026-09-01,23,Aisha
+OPS-1005,Create invoice for Corto - September,2026-09-01,22,Aisha
+OPS-1006,Create invoice for Delmar - September,2026-09-01,19,Aisha
+OPS-1007,Reconcile Stripe payouts with bank statement September,2026-09-01,106,Aisha
+OPS-1008,Copy new Shopify orders into fulfilment sheet Sep 02,2026-09-02,28,Rina
+OPS-1009,Reset password for customer #3028,2026-09-02,10,Ken
+OPS-1010,Onboard new wholesale customer Pim & Co,2026-09-02,41,Rina
+OPS-1011,Interview warehouse candidate,2026-09-02,54,Rina
+OPS-1012,Copy new Shopify orders into fulfilment sheet Sep 03,2026-09-03,24,Rina
+OPS-1013,Reset password for customer #9858,2026-09-03,9,Ken
+OPS-1014,Copy new Shopify orders into fulfilment sheet Sep 04,2026-09-04,28,Rina
+OPS-1015,"Follow up with suppliers who have not confirmed stock, week 36",2026-09-04,28,Aisha
+OPS-1016,Check ad spend vs budget in Meta and Google,2026-09-04,20,Tomas
+OPS-1017,Onboard new wholesale customer Kade,2026-09-04,34,Rina
+OPS-1018,Copy new Shopify orders into fulfilment sheet Sep 07,2026-09-07,25,Rina
+OPS-1019,Reset password for customer #4999,2026-09-07,9,Ken
+OPS-1020,Send weekly report to Acme (07/09),2026-09-07,43,Tomas
+OPS-1021,Send weekly report to Brightline (07/09),2026-09-07,35,Tomas
+OPS-1022,Send weekly report to Corto (07/09),2026-09-07,47,Tomas
+OPS-1023,Send weekly report to Delmar (07/09),2026-09-07,38,Tomas
+OPS-1024,Copy new Shopify orders into fulfilment sheet Sep 08,2026-09-08,24,Rina
+OPS-1025,Reset password for customer #9011,2026-09-08,4,Ken
+OPS-1026,Refund request order #83148 - damaged item,2026-09-08,15,Ken
+OPS-1027,Copy new Shopify orders into fulfilment sheet Sep 09,2026-09-09,22,Rina
+OPS-1028,Reset password for customer #8474,2026-09-09,10,Ken
+OPS-1029,Refund request order #22267 - damaged item,2026-09-09,15,Ken
+OPS-1030,Fix broken banner on homepage,2026-09-09,55,Ken
+OPS-1031,Copy new Shopify orders into fulfilment sheet Sep 10,2026-09-10,24,Rina
+OPS-1032,Refund request order #70515 - damaged item,2026-09-10,14,Ken
+OPS-1033,Copy new Shopify orders into fulfilment sheet Sep 11,2026-09-11,21,Rina
+OPS-1034,Reset password for customer #5056,2026-09-11,8,Ken
+OPS-1035,"Follow up with suppliers who have not confirmed stock, week 37",2026-09-11,36,Aisha
+OPS-1036,Check ad spend vs budget in Meta and Google,2026-09-11,18,Tomas
+OPS-1037,Copy new Shopify orders into fulfilment sheet Sep 14,2026-09-14,21,Rina
+OPS-1038,Send weekly report to Acme (14/09),2026-09-14,17,Tomas
+OPS-1039,Send weekly report to Brightline (14/09),2026-09-14,40,Tomas
+OPS-1040,Send weekly report to Corto (14/09),2026-09-14,43,Tomas
+OPS-1041,Send weekly report to Delmar (14/09),2026-09-14,47,Tomas
+OPS-1042,Onboard new wholesale customer Kade,2026-09-14,56,Rina
+OPS-1043,Copy new Shopify orders into fulfilment sheet Sep 15,2026-09-15,30,Rina
+OPS-1044,Reset password for customer #6220,2026-09-15,8,Ken
+OPS-1045,Copy new Shopify orders into fulfilment sheet Sep 16,2026-09-16,19,Rina
+OPS-1046,Reset password for customer #7428,2026-09-16,6,Ken
+OPS-1047,Copy new Shopify orders into fulfilment sheet Sep 17,2026-09-17,22,Rina
+OPS-1048,Onboard new wholesale customer Nordic Home,2026-09-17,48,Rina
+OPS-1049,Copy new Shopify orders into fulfilment sheet Sep 18,2026-09-18,19,Rina
+OPS-1050,"Follow up with suppliers who have not confirmed stock, week 38",2026-09-18,27,Aisha
+OPS-1051,Check ad spend vs budget in Meta and Google,2026-09-18,22,Tomas
+OPS-1052,Copy new Shopify orders into fulfilment sheet Sep 21,2026-09-21,26,Rina
+OPS-1053,Reset password for customer #8634,2026-09-21,7,Ken
+OPS-1054,Refund request order #54909 - damaged item,2026-09-21,12,Ken
+OPS-1055,Send weekly report to Acme (21/09),2026-09-21,39,Tomas
+OPS-1056,Send weekly report to Brightline (21/09),2026-09-21,31,Tomas
+OPS-1057,Send weekly report to Corto (21/09),2026-09-21,37,Tomas
+OPS-1058,Send weekly report to Delmar (21/09),2026-09-21,31,Tomas
+OPS-1059,Copy new Shopify orders into fulfilment sheet Sep 22,2026-09-22,20,Rina
+OPS-1060,Copy new Shopify orders into fulfilment sheet Sep 23,2026-09-23,31,Rina
+OPS-1061,Reset password for customer #5278,2026-09-23,5,Ken
+OPS-1062,Copy new Shopify orders into fulfilment sheet Sep 24,2026-09-24,24,Rina
+OPS-1063,Reset password for customer #4654,2026-09-24,6,Ken
+OPS-1064,Copy new Shopify orders into fulfilment sheet Sep 25,2026-09-25,19,Rina
+OPS-1065,Reset password for customer #4714,2026-09-25,9,Ken
+OPS-1066,"Follow up with suppliers who have not confirmed stock, week 39",2026-09-25,37,Aisha
+OPS-1067,Check ad spend vs budget in Meta and Google,2026-09-25,27,Tomas
+OPS-1068,Copy new Shopify orders into fulfilment sheet Sep 28,2026-09-28,24,Rina
+OPS-1069,Reset password for customer #6974,2026-09-28,9,Ken
+OPS-1070,Send weekly report to Acme (28/09),2026-09-28,42,Tomas
+OPS-1071,Send weekly report to Brightline (28/09),2026-09-28,35,Tomas
+OPS-1072,Send weekly report to Corto (28/09),2026-09-28,48,Tomas
+OPS-1073,Send weekly report to Delmar (28/09),2026-09-28,51,Tomas
+OPS-1074,Onboard new wholesale customer Ollo,2026-09-28,44,Rina
+OPS-1075,Copy new Shopify orders into fulfilment sheet Sep 29,2026-09-29,31,Rina
+OPS-1076,Copy new Shopify orders into fulfilment sheet Sep 30,2026-09-30,29,Rina
+OPS-1077,Reset password for customer #6447,2026-09-30,11,Ken
+OPS-1078,Copy new Shopify orders into fulfilment sheet Oct 01,2026-10-01,31,Rina
+OPS-1079,Reset password for customer #3602,2026-10-01,8,Ken
+OPS-1080,Refund request order #70994 - damaged item,2026-10-01,13,Ken
+OPS-1081,Create invoice for Acme - October,2026-10-01,21,Aisha
+OPS-1082,Create invoice for Brightline - October,2026-10-01,18,Aisha
+OPS-1083,Create invoice for Corto - October,2026-10-01,25,Aisha
+OPS-1084,Create invoice for Delmar - October,2026-10-01,10,Aisha
+OPS-1085,Reconcile Stripe payouts with bank statement October,2026-10-01,81,Aisha
+OPS-1086,Copy new Shopify orders into fulfilment sheet Oct 02,2026-10-02,21,Rina
+OPS-1087,Reset password for customer #2683,2026-10-02,4,Ken
+OPS-1088,"Follow up with suppliers who have not confirmed stock, week 40",2026-10-02,28,Aisha
+OPS-1089,Check ad spend vs budget in Meta and Google,2026-10-02,25,Tomas
+OPS-1090,Copy new Shopify orders into fulfilment sheet Oct 05,2026-10-05,18,Rina
+OPS-1091,Reset password for customer #3147,2026-10-05,10,Ken
+OPS-1092,Send weekly report to Acme (05/10),2026-10-05,45,Tomas
+OPS-1093,Send weekly report to Brightline (05/10),2026-10-05,32,Tomas
+OPS-1094,Send weekly report to Corto (05/10),2026-10-05,27,Tomas
+OPS-1095,Send weekly report to Delmar (05/10),2026-10-05,25,Tomas
+OPS-1096,Copy new Shopify orders into fulfilment sheet Oct 06,2026-10-06,24,Rina
+OPS-1097,Reset password for customer #9364,2026-10-06,10,Ken
+OPS-1098,Refund request order #10515 - damaged item,2026-10-06,12,Ken
+OPS-1099,Copy new Shopify orders into fulfilment sheet Oct 07,2026-10-07,29,Rina
+OPS-1100,Reset password for customer #2011,2026-10-07,10,Ken
+OPS-1101,Refund request order #77941 - damaged item,2026-10-07,9,Ken
+OPS-1102,Copy new Shopify orders into fulfilment sheet Oct 08,2026-10-08,24,Rina
+OPS-1103,Reset password for customer #4134,2026-10-08,8,Ken
+OPS-1104,Copy new Shopify orders into fulfilment sheet Oct 09,2026-10-09,33,Rina
+OPS-1105,"Follow up with suppliers who have not confirmed stock, week 41",2026-10-09,25,Aisha
+OPS-1106,Check ad spend vs budget in Meta and Google,2026-10-09,17,Tomas
+OPS-1107,Copy new Shopify orders into fulfilment sheet Oct 12,2026-10-12,22,Rina
+OPS-1108,Refund request order #83336 - damaged item,2026-10-12,7,Ken
+OPS-1109,Send weekly report to Acme (12/10),2026-10-12,44,Tomas
+OPS-1110,Send weekly report to Brightline (12/10),2026-10-12,37,Tomas
+OPS-1111,Send weekly report to Corto (12/10),2026-10-12,32,Tomas
+OPS-1112,Send weekly report to Delmar (12/10),2026-10-12,43,Tomas
+OPS-1113,Copy new Shopify orders into fulfilment sheet Oct 13,2026-10-13,22,Rina
+OPS-1114,Reset password for customer #5960,2026-10-13,7,Ken
+OPS-1115,Copy new Shopify orders into fulfilment sheet Oct 14,2026-10-14,23,Rina
+OPS-1116,Reset password for customer #3248,2026-10-14,6,Ken
+OPS-1117,Copy new Shopify orders into fulfilment sheet Oct 15,2026-10-15,20,Rina
+OPS-1118,Copy new Shopify orders into fulfilment sheet Oct 16,2026-10-16,28,Rina
+OPS-1119,Reset password for customer #6556,2026-10-16,7,Ken
+OPS-1120,Refund request order #57966 - damaged item,2026-10-16,13,Ken
+OPS-1121,"Follow up with suppliers who have not confirmed stock, week 42",2026-10-16,38,Aisha
+OPS-1122,Check ad spend vs budget in Meta and Google,2026-10-16,21,Tomas
+OPS-1123,Fix broken banner on homepage,2026-10-16,56,Aisha
+OPS-1124,Copy new Shopify orders into fulfilment sheet Oct 19,2026-10-19,25,Rina
+OPS-1125,Reset password for customer #1648,2026-10-19,9,Ken
+OPS-1126,Send weekly report to Acme (19/10),2026-10-19,37,Tomas
+OPS-1127,Send weekly report to Brightline (19/10),2026-10-19,47,Tomas
+OPS-1128,Send weekly report to Corto (19/10),2026-10-19,26,Tomas
+OPS-1129,Send weekly report to Delmar (19/10),2026-10-19,31,Tomas
+OPS-1130,Copy new Shopify orders into fulfilment sheet Oct 20,2026-10-20,14,Rina
+OPS-1131,Reset password for customer #9103,2026-10-20,8,Ken
+OPS-1132,Refund request order #34031 - damaged item,2026-10-20,11,Ken
+OPS-1133,Copy new Shopify orders into fulfilment sheet Oct 21,2026-10-21,32,Rina
+OPS-1134,Refund request order #39151 - damaged item,2026-10-21,11,Ken
+OPS-1135,Onboard new wholesale customer Nordic Home,2026-10-21,37,Rina
+OPS-1136,Copy new Shopify orders into fulfilment sheet Oct 22,2026-10-22,26,Rina
+OPS-1137,Refund request order #26937 - damaged item,2026-10-22,16,Ken
+OPS-1138,Copy new Shopify orders into fulfilment sheet Oct 23,2026-10-23,27,Rina
+OPS-1139,Reset password for customer #3967,2026-10-23,8,Ken
+OPS-1140,Refund request order #36983 - damaged item,2026-10-23,14,Ken
+OPS-1141,"Follow up with suppliers who have not confirmed stock, week 43",2026-10-23,28,Aisha
+OPS-1142,Check ad spend vs budget in Meta and Google,2026-10-23,25,Tomas
+OPS-1143,Onboard new wholesale customer Ollo,2026-10-24,47,Rina
+OPS-1144,Copy new Shopify orders into fulfilment sheet Oct 26,2026-10-26,25,Rina
+OPS-1145,Reset password for customer #8324,2026-10-26,10,Ken
+OPS-1146,Send weekly report to Acme (26/10),2026-10-26,49,Tomas
+OPS-1147,Send weekly report to Brightline (26/10),2026-10-26,25,Tomas
+OPS-1148,Send weekly report to Corto (26/10),2026-10-26,40,Tomas
+OPS-1149,Send weekly report to Delmar (26/10),2026-10-26,33,Tomas
+OPS-1150,Copy new Shopify orders into fulfilment sheet Oct 27,2026-10-27,29,Rina
+OPS-1151,Reset password for customer #3289,2026-10-27,7,Ken
+OPS-1152,Refund request order #27015 - damaged item,2026-10-27,13,Ken
+OPS-1153,Onboard new wholesale customer Ollo,2026-10-27,42,Rina
+OPS-1154,Copy new Shopify orders into fulfilment sheet Oct 28,2026-10-28,26,Rina
+OPS-1155,Reset password for customer #9289,2026-10-28,7,Ken
+OPS-1156,Refund request order #48411 - damaged item,2026-10-28,10,Ken
+OPS-1157,Onboard new wholesale customer Kade,2026-10-28,50,Rina
+OPS-1158,Copy new Shopify orders into fulfilment sheet Oct 29,2026-10-29,30,Rina
+OPS-1159,Copy new Shopify orders into fulfilment sheet Oct 30,2026-10-30,29,Rina
+OPS-1160,Reset password for customer #1017,2026-10-30,8,Ken
+OPS-1161,Refund request order #20995 - damaged item,2026-10-30,9,Ken
+OPS-1162,"Follow up with suppliers who have not confirmed stock, week 44",2026-10-30,31,Aisha
+OPS-1163,Check ad spend vs budget in Meta and Google,2026-10-30,21,Tomas
+OPS-1164,Onboard new wholesale customer Ollo,2026-10-30,55,Rina
+OPS-1165,Create invoice for Acme - November,2026-11-01,17,Aisha
+OPS-1166,Create invoice for Brightline - November,2026-11-01,22,Aisha
+OPS-1167,Create invoice for Corto - November,2026-11-01,19,Aisha
+OPS-1168,Create invoice for Delmar - November,2026-11-01,19,Aisha
+OPS-1169,Reconcile Stripe payouts with bank statement November,2026-11-01,124,Aisha
+OPS-1170,Copy new Shopify orders into fulfilment sheet Nov 02,2026-11-02,22,Rina
+OPS-1171,Send weekly report to Acme (02/11),2026-11-02,41,Tomas
+OPS-1172,Send weekly report to Brightline (02/11),2026-11-02,27,Tomas
+OPS-1173,Send weekly report to Corto (02/11),2026-11-02,33,Tomas
+OPS-1174,Send weekly report to Delmar (02/11),2026-11-02,40,Tomas
+OPS-1175,Copy new Shopify orders into fulfilment sheet Nov 03,2026-11-03,29,Rina
+OPS-1176,Reset password for customer #8032,2026-11-03,6,Ken
+OPS-1177,Copy new Shopify orders into fulfilment sheet Nov 04,2026-11-04,19,Rina
+OPS-1178,Copy new Shopify orders into fulfilment sheet Nov 05,2026-11-05,24,Rina
+OPS-1179,Copy new Shopify orders into fulfilment sheet Nov 06,2026-11-06,28,Rina
+OPS-1180,Reset password for customer #2718,2026-11-06,8,Ken
+OPS-1181,"Follow up with suppliers who have not confirmed stock, week 45",2026-11-06,28,Aisha
+OPS-1182,Check ad spend vs budget in Meta and Google,2026-11-06,20,Tomas
+OPS-1183,Onboard new wholesale customer Kade,2026-11-06,44,Rina
+OPS-1184,Copy new Shopify orders into fulfilment sheet Nov 09,2026-11-09,25,Rina
+OPS-1185,Reset password for customer #8763,2026-11-09,8,Ken
+OPS-1186,Refund request order #36898 - damaged item,2026-11-09,13,Ken
+OPS-1187,Send weekly report to Acme (09/11),2026-11-09,41,Tomas
+OPS-1188,Send weekly report to Brightline (09/11),2026-11-09,52,Tomas
+OPS-1189,Send weekly report to Corto (09/11),2026-11-09,25,Tomas
+OPS-1190,Send weekly report to Delmar (09/11),2026-11-09,44,Tomas
+OPS-1191,Onboard new wholesale customer Ollo,2026-11-09,46,Rina
+OPS-1192,Copy new Shopify orders into fulfilment sheet Nov 10,2026-11-10,18,Rina
+OPS-1193,Reset password for customer #3415,2026-11-10,7,Ken
+OPS-1194,Copy new Shopify orders into fulfilment sheet Nov 11,2026-11-11,31,Rina
+OPS-1195,Reset password for customer #8959,2026-11-11,8,Ken
+OPS-1196,Copy new Shopify orders into fulfilment sheet Nov 12,2026-11-12,32,Rina
+OPS-1197,Reset password for customer #8613,2026-11-12,5,Ken
+OPS-1198,Copy new Shopify orders into fulfilment sheet Nov 13,2026-11-13,27,Rina
+OPS-1199,Reset password for customer #8748,2026-11-13,10,Ken
+OPS-1200,"Follow up with suppliers who have not confirmed stock, week 46",2026-11-13,31,Aisha
+OPS-1201,Check ad spend vs budget in Meta and Google,2026-11-13,24,Tomas
+OPS-1202,Copy new Shopify orders into fulfilment sheet Nov 16,2026-11-16,24,Rina
+OPS-1203,Reset password for customer #6890,2026-11-16,10,Ken
+OPS-1204,Send weekly report to Acme (16/11),2026-11-16,51,Tomas
+OPS-1205,Send weekly report to Brightline (16/11),2026-11-16,49,Tomas
+OPS-1206,Send weekly report to Corto (16/11),2026-11-16,32,Tomas
+OPS-1207,Send weekly report to Delmar (16/11),2026-11-16,42,Tomas
+OPS-1208,Plan Q1 campaign ideas,2026-11-16,85,Ken
+OPS-1209,Copy new Shopify orders into fulfilment sheet Nov 17,2026-11-17,23,Rina
+OPS-1210,Copy new Shopify orders into fulfilment sheet Nov 18,2026-11-18,20,Rina
+OPS-1211,Reset password for customer #6317,2026-11-18,8,Ken
+OPS-1212,Refund request order #35656 - damaged item,2026-11-18,7,Ken
+OPS-1213,Copy new Shopify orders into fulfilment sheet Nov 19,2026-11-19,24,Rina
+OPS-1214,Reset password for customer #2251,2026-11-19,9,Ken
+OPS-1215,Copy new Shopify orders into fulfilment sheet Nov 20,2026-11-20,27,Rina
+OPS-1216,Refund request order #29518 - damaged item,2026-11-20,12,Ken
+OPS-1217,"Follow up with suppliers who have not confirmed stock, week 47",2026-11-20,30,Aisha
+OPS-1218,Check ad spend vs budget in Meta and Google,2026-11-20,23,Tomas
+OPS-1219,Copy new Shopify orders into fulfilment sheet Nov 23,2026-11-23,17,Rina
+OPS-1220,Send weekly report to Acme (23/11),2026-11-23,27,Tomas
+OPS-1221,Send weekly report to Brightline (23/11),2026-11-23,40,Tomas
+OPS-1222,Send weekly report to Corto (23/11),2026-11-23,37,Tomas
+OPS-1223,Send weekly report to Delmar (23/11),2026-11-23,39,Tomas
+OPS-1224,Copy new Shopify orders into fulfilment sheet Nov 24,2026-11-24,20,Rina
+OPS-1225,Reset password for customer #1802,2026-11-24,10,Ken
+OPS-1226,Refund request order #64377 - damaged item,2026-11-24,10,Ken
+OPS-1227,Copy new Shopify orders into fulfilment sheet Nov 25,2026-11-25,24,Rina
+OPS-1228,Reset password for customer #4910,2026-11-25,4,Ken
+OPS-1229,Refund request order #83049 - damaged item,2026-11-25,11,Ken
+OPS-1230,Copy new Shopify orders into fulfilment sheet Nov 26,2026-11-26,23,Rina
+OPS-1231,Reset password for customer #9144,2026-11-26,6,Ken
+OPS-1232,Refund request order #68977 - damaged item,2026-11-26,11,Ken
+OPS-1233,Copy new Shopify orders into fulfilment sheet Nov 27,2026-11-27,25,Rina
+OPS-1234,Reset password for customer #6231,2026-11-27,9,Ken
+OPS-1235,Refund request order #43863 - damaged item,2026-11-27,13,Ken
+OPS-1236,"Follow up with suppliers who have not confirmed stock, week 48",2026-11-27,26,Aisha
+OPS-1237,Check ad spend vs budget in Meta and Google,2026-11-27,28,Tomas
+OPS-1238,Copy new Shopify orders into fulfilment sheet Nov 30,2026-11-30,26,Rina
+OPS-1239,Reset password for customer #6900,2026-11-30,9,Ken
+OPS-1240,Send weekly report to Acme (30/11),2026-11-30,47,Tomas
+OPS-1241,Send weekly report to Brightline (30/11),2026-11-30,44,Tomas
+OPS-1242,Send weekly report to Corto (30/11),2026-11-30,36,Tomas
+OPS-1243,Send weekly report to Delmar (30/11),2026-11-30,39,Tomas

@@ -1,0 +1,101 @@
+{
+  "name": "Draft: Onboard a new customer or hire (onboard wholesale customer)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "onboard-wholesale-customer",
+        "options": {}
+      },
+      "id": "cd59482b-8caf-5772-8257-388c7f561e3f",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Receive the signup.\n// Replaces the manual task: \"Onboard new wholesale customer Pim & Co\"\nreturn $input.all();"
+      },
+      "id": "42d2db7d-4ebf-5612-9ef4-06308d7b6eb1",
+      "name": "1. Receive the signup",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Create accounts and folders.\n// Replaces the manual task: \"Onboard new wholesale customer Pim & Co\"\nreturn $input.all();"
+      },
+      "id": "42dd6491-e3a4-55a1-9ed2-1458e5851fbc",
+      "name": "2. Create accounts and folders",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// TODO: Send the welcome pack.\n// Replaces the manual task: \"Onboard new wholesale customer Pim & Co\"\nreturn $input.all();"
+      },
+      "id": "83c578f7-4e1f-51db-b9ee-f7a9e4f2314e",
+      "name": "3. Send the welcome pack",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "1. Receive the signup",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Receive the signup": {
+      "main": [
+        [
+          {
+            "node": "2. Create accounts and folders",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Create accounts and folders": {
+      "main": [
+        [
+          {
+            "node": "3. Send the welcome pack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "note": "Saves about 3.0 h/month. Drafted by ops-leak-finder; fill in credentials and logic before activating."
+  }
+}
